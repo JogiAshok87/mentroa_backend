@@ -1,10 +1,10 @@
-Mentora Backend Assignment
+## Mentora Backend Assignment
 
 A simplified backend for a mentorship platform where parents, students, and mentors interact.
 
 This project implements authentication, lesson management, student creation, booking system, session management, and an LLM-based text summarization endpoint.
 
-Tech Stack
+##Tech Stack
 
 Node.js
 
@@ -22,7 +22,7 @@ express-rate-limit
 
 OpenAI API (LLM summarization)
 
-Project Structure
+## Project Structure
 mentora-backend
 │
 ├── controllers
@@ -56,19 +56,20 @@ mentora-backend
 ├── package.json
 ├── .env
 └── README.md
-Installation
 
-Clone the repository
+## Installation
 
-git clone <your-repo-url>
+1) Clone the repository
+
+2) git clone <your-repo-url>
 cd mentora-backend
 
-Install dependencies
+3) Install dependencies
 
-npm install
+4) npm install
 Environment Variables
 
-Create a .env file in the root directory.
+5) Create a .env file in the root directory.
 
 Example:
 
@@ -76,7 +77,8 @@ PORT=5000
 MONGO_URI=your_mongodb_connection
 JWT_SECRET=your_secret_key
 OPENAI_API_KEY=your_openai_api_key
-Running the Server
+
+## Running the Server
 
 Start the development server:
 
@@ -85,8 +87,9 @@ npm start
 Server will run at:
 
 http://localhost:5000
-Authentication APIs
-Signup
+
+*** Authentication APIs ***
+1) Signup
 POST /auth/signup
 
 Example body:
@@ -104,7 +107,7 @@ parent
 
 mentor
 
-Login
+2) Login
 POST /auth/login
 
 Example body:
@@ -113,7 +116,8 @@ Example body:
 "email":"parent@test.com",
 "password":"123456"
 }
-Get Current User
+
+3) Get Current User
 GET /auth/me
 
 Header:
@@ -129,7 +133,7 @@ Body:
 "name":"Student1",
 "age":12
 }
-Get Students
+4) Get Students
 GET /students
 
 Returns all students belonging to the parent.
@@ -144,7 +148,7 @@ Body:
 "title":"Math Basics",
 "description":"Introduction to algebra"
 }
-Booking System
+5) Booking System
 
 Parents can assign a student to a lesson.
 
@@ -161,7 +165,7 @@ Session APIs
 
 Each lesson can contain multiple sessions.
 
-Create Session
+6) Create Session
 POST /sessions
 
 Body:
@@ -174,7 +178,8 @@ Body:
 }
 Get Lesson Sessions
 GET /sessions/lesson/:lessonId
-LLM Summarization API
+
+7) LLM Summarization API
 
 Endpoint:
 
@@ -207,7 +212,7 @@ The LLM endpoint is protected with rate limiting:
 20 requests per minute
 Security
 
-This project implements:
+## This project implements:
 
 JWT Authentication
 
